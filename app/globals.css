@@ -1,0 +1,188 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #f4efe6;
+  --bg-deep: #efe8db;
+  --surface: #ffffff;
+  --surface-2: #e9efe9;
+  --text: #1d2b26;
+  --muted: #5c6a62;
+  --accent: #2c6555;
+  --accent-soft: #3c7c69;
+  --accent-2: #c19a5b;
+  --accent-2-soft: #d4b884;
+  --border: #e2dccd;
+  --border-strong: #d2cbb8;
+  --shadow-color: 28, 48, 41;
+}
+
+* {
+  border-color: var(--border);
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-feature-settings: 'kern', 'liga', 'calt';
+}
+
+/* warmer, lebendiger Hintergrund-Verlauf */
+body {
+  background-image:
+    radial-gradient(120% 80% at 100% 0%, rgba(44, 101, 85, 0.05) 0%, transparent 45%),
+    radial-gradient(90% 70% at 0% 100%, rgba(193, 154, 91, 0.05) 0%, transparent 50%);
+  background-attachment: fixed;
+}
+
+::selection {
+  background: var(--accent);
+  color: #fff;
+}
+
+/* Feines Grain-Overlay für Premium-Textur */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+  opacity: 0.022;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ─── Scroll-Reveal ─────────────────────────────────────── */
+.reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Variante: feiner Clip-Reveal von links (für editoriale Bilder) */
+.reveal-clip {
+  opacity: 0;
+  clip-path: inset(0 100% 0 0);
+  transition: clip-path 1.1s cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 0.6s ease;
+}
+.reveal-clip.is-visible {
+  opacity: 1;
+  clip-path: inset(0 0 0 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal,
+  .reveal-clip {
+    opacity: 1;
+    transform: none;
+    clip-path: none;
+    transition: none;
+  }
+  .float-slow {
+    animation: none !important;
+  }
+}
+
+/* ─── Sanfter Hover-Lift ────────────────────────────────── */
+.lift {
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.45s ease;
+}
+.lift:hover {
+  transform: translateY(-7px);
+}
+
+/* ─── Eyebrow / Kicker ──────────────────────────────────── */
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.74rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--accent);
+}
+.kicker::before {
+  content: '';
+  width: 1.75rem;
+  height: 1px;
+  background: linear-gradient(90deg, var(--accent), transparent);
+}
+
+/* feine horizontale Linie mit Akzent */
+.hairline {
+  height: 1px;
+  background: linear-gradient(90deg, var(--accent) 0%, transparent 60%);
+}
+
+/* ─── Editoriale Display-Headline ───────────────────────── */
+.display-balance {
+  text-wrap: balance;
+  letter-spacing: -0.02em;
+}
+
+/* sanfter Text-Verlauf für Akzentworte */
+.text-gradient {
+  background: linear-gradient(100deg, var(--accent) 0%, var(--accent-soft) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ─── schwebende Animation für Info-Karten ──────────────── */
+@keyframes floaty {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-9px); }
+}
+.float-slow {
+  animation: floaty 6s ease-in-out infinite;
+}
+
+/* ─── Premium-Glas-Karte ────────────────────────────────── */
+.glass {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(14px) saturate(140%);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+}
+
+/* ─── Karten-Schatten-Token ─────────────────────────────── */
+.shadow-soft {
+  box-shadow: 0 1px 2px rgba(var(--shadow-color), 0.04),
+    0 12px 30px -18px rgba(var(--shadow-color), 0.22);
+}
+.shadow-float {
+  box-shadow: 0 2px 4px rgba(var(--shadow-color), 0.05),
+    0 30px 60px -32px rgba(var(--shadow-color), 0.34);
+}
+.shadow-deep {
+  box-shadow: 0 40px 90px -48px rgba(var(--shadow-color), 0.45);
+}
+
+/* dünner, edler Fokus-Ring für Tastaturnutzung */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
