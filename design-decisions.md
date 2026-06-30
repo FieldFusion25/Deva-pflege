@@ -43,7 +43,16 @@ anfühlen, nicht nach Praxis.
   Premium = Zurückhaltung
 - Eigenes SVG-Wortmarken-Logo „DEVA" mit Blatt/Herz-Mark
 
-## Farbwelt-Update — Warmes Blau-Grün (Teal)
+## Farbwelt-Update — Blau-Weiß (final, Kundenwunsch)
+Auf klassisch-medizinisches Blau-Weiß umgestellt: seriös, vertrauensvoll, viel Weiß.
+- --bg:        #F5F8FC  (sehr helles, kühles Blau-Weiß)
+- --surface-2: #E9F1FA  (zarter Blau-Tint für Bänder/Karten)
+- --text:      #14253B  (tiefes Marineblau-Slate)
+- --accent:    #1F5F9E  (Vertrauens-Blau)
+- --accent-2:  #4FA8D8  (helleres Himmelblau — Unterstrich/Highlights)
+- Favicon, Hero-Auren, Quote-/Bild-Overlays auf Blau-Töne angepasst.
+
+## Farbwelt-Zwischenstand — Warmes Blau-Grün (Teal, verworfen)
 Auf Kundenwunsch von Salbei/Gold auf eine medizinisch-frische, aber warme
 Teal-Palette umgestellt. Frischer & gesundheitstypischer, ohne kühl-klinisch zu wirken.
 - --bg:        #F6F3EC  (warmer Sand)

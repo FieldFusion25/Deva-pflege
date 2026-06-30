@@ -3,19 +3,19 @@
 @tailwind utilities;
 
 :root {
-  --bg: #f6f3ec;
-  --bg-deep: #efe9de;
+  --bg: #f5f8fc;
+  --bg-deep: #eaf1f9;
   --surface: #ffffff;
-  --surface-2: #e4efee;
-  --text: #18302f;
-  --muted: #566a68;
-  --accent: #156c72;
-  --accent-soft: #1c828a;
-  --accent-2: #e08a6b;
-  --accent-2-soft: #ecaa92;
-  --border: #ddded2;
-  --border-strong: #cdcebf;
-  --shadow-color: 17, 54, 56;
+  --surface-2: #e9f1fa;
+  --text: #14253b;
+  --muted: #57697f;
+  --accent: #1f5f9e;
+  --accent-soft: #2b76bd;
+  --accent-2: #4fa8d8;
+  --accent-2-soft: #8fcbe8;
+  --border: #dde7f1;
+  --border-strong: #c8d6e6;
+  --shadow-color: 20, 47, 80;
 }
 
 * {
@@ -40,8 +40,8 @@ body {
 /* warmer, lebendiger Hintergrund-Verlauf */
 body {
   background-image:
-    radial-gradient(120% 80% at 100% 0%, rgba(21, 108, 114, 0.055) 0%, transparent 45%),
-    radial-gradient(90% 70% at 0% 100%, rgba(224, 138, 107, 0.05) 0%, transparent 50%);
+    radial-gradient(120% 80% at 100% 0%, rgba(31, 95, 158, 0.06) 0%, transparent 45%),
+    radial-gradient(90% 70% at 0% 100%, rgba(79, 168, 216, 0.06) 0%, transparent 50%);
   background-attachment: fixed;
 }
 
