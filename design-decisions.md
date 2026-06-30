@@ -43,6 +43,16 @@ anfühlen, nicht nach Praxis.
   Premium = Zurückhaltung
 - Eigenes SVG-Wortmarken-Logo „DEVA" mit Blatt/Herz-Mark
 
+## Farbwelt-Update — Warmes Blau-Grün (Teal)
+Auf Kundenwunsch von Salbei/Gold auf eine medizinisch-frische, aber warme
+Teal-Palette umgestellt. Frischer & gesundheitstypischer, ohne kühl-klinisch zu wirken.
+- --bg:        #F6F3EC  (warmer Sand)
+- --surface-2: #E4EFEE  (Aqua-Tint für Bänder/Karten)
+- --text:      #18302F  (tiefes Teal-Slate)
+- --accent:    #156C72  (Teal — vertrauensvoll, frisch)
+- --accent-2:  #E08A6B  (warme Koralle — sparsamer Wärme-Akzent statt Gold)
+- Favicon, Hero-Auren, Quote-/Bild-Overlays auf Teal/Koralle angepasst.
+
 ## Editorial-Premium-Upgrade (Redesign)
 Vom soliden Praxis-Layout zu einem Boutique-Marken-Auftritt auf Weltklasse-Niveau —
 mehr Charakter, Tiefe und Choreografie, ohne die warme Salbei-Identität zu verlieren.

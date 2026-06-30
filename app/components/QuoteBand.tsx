@@ -17,7 +17,7 @@ export default function QuoteBand() {
           className="absolute inset-0"
           style={{
             background:
-              'linear-gradient(120deg, rgba(24,46,40,0.95) 0%, rgba(24,46,40,0.82) 50%, rgba(24,46,40,0.55) 100%)',
+              'linear-gradient(120deg, rgba(13,52,54,0.95) 0%, rgba(13,52,54,0.82) 50%, rgba(13,52,54,0.55) 100%)',
           }}
         />
       </div>

@@ -39,8 +39,8 @@ export default function Logo({ className = '' }: LogoProps) {
           strokeLinecap="round"
           strokeLinejoin="round"
         />
-        {/* feiner Gold-Akzentpunkt */}
-        <circle cx="18" cy="11.5" r="1.4" fill="var(--accent-2)" />
+        {/* feiner Akzentpunkt */}
+        <circle cx="18" cy="11.5" r="1.4" fill="var(--accent-2-soft)" />
       </svg>
       <span className="leading-none">
         <span className="font-display text-[1.4rem] font-semibold tracking-tight text-text">

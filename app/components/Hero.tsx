@@ -9,7 +9,7 @@ export default function Hero() {
         className="pointer-events-none absolute -right-48 -top-32 h-[560px] w-[560px] rounded-full opacity-50 blur-3xl"
         style={{
           background:
-            'radial-gradient(circle, rgba(44,101,85,0.20) 0%, transparent 70%)',
+            'radial-gradient(circle, rgba(21,108,114,0.20) 0%, transparent 70%)',
         }}
       />
       <div
@@ -17,7 +17,7 @@ export default function Hero() {
         className="pointer-events-none absolute -left-40 top-1/3 h-[420px] w-[420px] rounded-full opacity-40 blur-3xl"
         style={{
           background:
-            'radial-gradient(circle, rgba(193,154,91,0.16) 0%, transparent 70%)',
+            'radial-gradient(circle, rgba(224,138,107,0.16) 0%, transparent 70%)',
         }}
       />
 
@@ -140,7 +140,7 @@ export default function Hero() {
                 className="absolute inset-0"
                 style={{
                   background:
-                    'linear-gradient(180deg, transparent 50%, rgba(29,43,38,0.32) 100%)',
+                    'linear-gradient(180deg, transparent 50%, rgba(18,48,47,0.32) 100%)',
                 }}
               />
             </div>
